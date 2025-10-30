@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration & Marks Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Student Registration Form</h2>
+  <form id="regForm" onsubmit="return validateForm()">
+    <h3>Personal Details</h3>
+    First Name: <input type="text" name="first_name" id="first_name">
+    <div class="error" id="fnameErr"></div>
+
+    Last Name: <input type="text" name="last_name" id="last_name">
+    <div class="error" id="lnameErr"></div>
+
+    User ID: <input type="text" name="user_id" id="user_id">
+    <div class="error" id="uidErr"></div>
+
+    Password: <input type="password" name="password" id="password">
+    <div class="error" id="passErr"></div>
+
+    Email: <input type="email" name="email" id="email">
+    <div class="error" id="emailErr"></div>
+
+    Age: <input type="number" name="age" id="age">
+    <div class="error" id="ageErr"></div>
+
+    Description:
+    <textarea rows="5" name="description">Enter description here...</textarea>
+
+    <h3>Favorite Subjects</h3>
+    <label><input type="checkbox" name="subject" value="Maths">Maths</label>
+    <label><input type="checkbox" name="subject" value="Physics">Physics</label>
+    <label><input type="checkbox" name="subject" value="Chemistry">Chemistry</label>
+    <div class="error" id="subjectErr"></div>
+
+    <h3>Gender</h3>
+    <label><input type="radio" name="gender" value="male">Male</label>
+    <label><input type="radio" name="gender" value="female">Female</label>
+    <div class="error" id="genderErr"></div>
+
+    <h3>Subject to Submit Assessment</h3>
+    <select name="dropdown">
+      <option value="Maths">Maths</option>
+      <option value="Physics">Physics</option>
+      <option value="Chemistry">Chemistry</option>
+    </select>
+
+    <h3>Upload File</h3>
+    <input type="file" name="fileupload" accept="image/*">
+    <input type="hidden" name="pagename" value="10" />
+
+    <br><br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+    <input type="button" value="OK" onclick="alert('Form OK clicked!')">
+
+    <marquee width="60%">Thank you for your submission!</marquee>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
